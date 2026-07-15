@@ -1,0 +1,2447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zindagi Asan | Customer</title>
+<style>
+    /* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+
+  
+    color:#222;
+
+}
+
+
+
+/* =========================
+        HEADER
+========================= */
+
+
+header{
+
+    width:100%;
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+
+.navbar{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:18px 0;
+
+}
+
+
+
+
+/* LOGO */
+
+.logo{
+
+    font-size:28px;
+    font-weight:700;
+    color:#19a463;
+
+}
+
+
+.logo span{
+
+    color:#222;
+
+}
+
+
+
+
+
+
+/* MENU */
+
+.nav-links{
+
+    display:flex;
+    gap:35px;
+    list-style:none;
+
+}
+
+
+
+.nav-links a{
+
+    text-decoration:none;
+    color:#333;
+    font-size:16px;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+
+
+.nav-links a:hover{
+
+    color:#19a463;
+
+}
+
+
+
+
+
+
+/* NAV BUTTON */
+
+.nav-buttons{
+
+    display:flex;
+    gap:15px;
+
+}
+
+
+
+.nav-buttons a{
+
+    text-decoration:none;
+
+    padding:10px 22px;
+
+    border-radius:25px;
+
+    background:#19a463;
+
+    color:white;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+
+
+.nav-buttons a:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+
+
+.nav-buttons a:last-child{
+
+    background:white;
+
+    color:#19a463;
+
+    border:2px solid #19a463;
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+        HERO SECTION
+========================= */
+.heroo {
+    width: 100%;
+    background:linear-gradient(135deg,#dcdedf,#f1fffc);
+}
+
+.customer-hero{
+
+    min-height:90vh;
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:40px;
+
+
+}
+
+
+
+
+
+.hero-content{
+
+    width:50%;
+
+}
+
+
+
+
+
+.hero-content h1{
+
+    font-size:48px;
+
+    line-height:1.2;
+
+    color:#222;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.hero-content h1::first-letter{
+
+    color:#19a463;
+
+}
+
+
+
+
+.hero-content p{
+
+    font-size:18px;
+
+    color:#666;
+
+    line-height:1.7;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+
+.search-box{
+
+    display:flex;
+
+    width:100%;
+
+    max-width:450px;
+
+    background:white;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+
+}
+
+
+
+
+
+.search-box input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    padding:16px 20px;
+
+    font-size:15px;
+
+}
+
+
+
+
+.search-box button{
+
+    border:none;
+
+    background:#19a463;
+
+    color:white;
+
+    padding:0 30px;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+
+.hero-btn{
+
+    margin-top:25px;
+
+}
+
+
+
+.hero-btn a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#19a463;
+
+    color:white;
+
+    padding:13px 30px;
+
+    border-radius:30px;
+
+}
+
+
+
+
+
+/* HERO IMAGE */
+
+
+.hero-image{
+
+    width:45%;
+
+}
+
+
+
+.hero-image img{
+
+    width:100%;
+
+    max-width:500px;
+
+    animation:float 3s infinite ease-in-out;
+
+}
+
+
+
+@keyframes float{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+/* =========================
+      SERVICES SECTION
+========================= */
+
+
+.services{
+
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+
+}
+
+
+
+
+.section-title{
+
+    text-align:center;
+    margin-bottom:50px;
+
+}
+
+
+
+.section-title h2{
+
+    font-size:36px;
+    color:#222;
+    margin-bottom:10px;
+
+}
+
+
+
+.section-title p{
+
+    color:#666;
+    font-size:16px;
+
+}
+
+
+
+
+
+
+/* SERVICE CONTAINER */
+
+
+.service-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+
+
+
+
+/* SERVICE CARD */
+
+
+.service-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+    transition:.3s;
+
+}
+
+
+
+
+
+.service-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+
+
+
+/* SERVICE IMAGE */
+
+
+.service-card img{
+
+    width:100%;
+
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+.service-card h3{
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+    color:#222;
+
+}
+
+
+
+
+.service-card p{
+
+    font-size:14px;
+
+    color:#666;
+
+    line-height:1.6;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+.service-card a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:#19a463;
+
+    color:white;
+
+    padding:10px 22px;
+
+    border-radius:25px;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+
+
+
+.service-card a:hover{
+
+    background:#147d4b;
+
+}
+
+
+
+
+
+
+/* =========================
+      HOW WORK SECTION
+========================= */
+
+
+.how-work{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:100px auto;
+
+}
+
+
+
+
+
+.work-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+
+
+
+
+.work-card{
+
+    background:white;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+    transition:.3s;
+
+}
+
+
+
+.work-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+
+
+
+
+.work-number{
+
+    width:60px;
+
+    height:60px;
+
+    margin:auto;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#19a463;
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    border-radius:50%;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+.work-card h3{
+
+    margin-bottom:12px;
+
+    font-size:22px;
+
+}
+
+
+
+.work-card p{
+
+    color:#666;
+
+    line-height:1.6;
+
+}
+/* =========================
+        ABOUT SECTION
+========================= */
+
+
+.about{
+
+    width:90%;
+
+    max-width:1000px;
+
+    margin:100px auto;
+
+    background:white;
+
+    padding:60px 50px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+}
+
+
+
+.about-content h2{
+
+    font-size:36px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+.about-content p{
+
+    color:#666;
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+       WHY CHOOSE US
+========================= */
+
+
+.choose-us{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:100px auto;
+
+}
+
+
+
+
+
+.choose-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+
+
+
+
+
+.choose-card{
+
+    background:white;
+
+    padding:35px 25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+    transition:.3s;
+
+}
+
+
+
+
+.choose-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+
+
+.choose-card h3{
+
+    font-size:22px;
+
+    margin-bottom:15px;
+
+    color:#222;
+
+}
+
+
+
+
+
+.choose-card p{
+
+    color:#666;
+
+    line-height:1.6;
+
+}
+
+
+
+
+
+
+
+
+
+/* =========================
+       CONTACT SECTION
+========================= */
+  .form-section-wrapper {
+        display: flex;
+        justify-content: center; /* Horizontally center */
+        align-items: center;     /* Vertically center */
+        width: 100%;
+        padding: 40px 20px;
+        box-sizing: border-box;
+        background-color: #158055;
+    }
+
+    /* 2. Form container box styling */
+    .service-request-container {
+        background-color: #ffffff;
+        width: 100%;
+        max-width: 420px; /* Laptop/Desktop standard width */
+        border-radius: 40px;
+        padding: 40px 30px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        box-sizing: border-box;
+        border: 1px solid #eaeaea;
+    }
+
+    .service-request-container * {
+        box-sizing: border-box;
+    }
+
+    .service-request-title {
+        color: #1aa06a;
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 1.2;
+        margin-top: 0;
+        margin-bottom: 15px;
+    }
+
+    .service-request-subtitle {
+        color: #666666;
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 25px;
+    }
+
+    .service-input-group {
+        margin-bottom: 16px;
+    }
+
+    .service-input-field {
+        width: 100%;
+        padding: 14px 18px;
+        border: 1px solid #dcdcdc;
+        border-radius: 12px;
+        font-size: 15px;
+        color: #333333;
+        outline: none;
+        transition: all 0.3s ease;
+    }
+
+    .service-input-field::placeholder {
+        color: #a0a0a0;
+    }
+
+    .service-input-field:focus {
+        border-color: #1aa06a;
+        box-shadow: 0 0 0 3px rgba(26, 160, 106, 0.1);
+    }
+
+    textarea.service-input-field {
+        resize: none;
+        height: 120px;
+    }
+
+    .service-submit-btn {
+        background-color: #1aa06a;
+        color: #ffffff;
+        border: none;
+        width: 100%;
+        padding: 15px;
+        border-radius: 30px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-top: 8px;
+        transition: background-color 0.3s ease;
+    }
+
+    .service-submit-btn:hover {
+        background-color: #158055;
+    }
+
+    /* 3. Media Queries (Mobile aur Tablets ke liye responsive design) */
+    @media (max-width: 480px) {
+        .form-section-wrapper {
+            padding: 20px 10px;
+        }
+        
+        .service-request-container {
+            padding: 30px 20px;
+            border-radius: 25px;
+            max-width: 100%; /* Mobile par poori width cover karega padding chor kar */
+        }
+
+        .service-request-title {
+            font-size: 26px;
+        }
+
+        .service-request-subtitle {
+            font-size: 14px;
+        }
+        
+        .service-input-field {
+            padding: 12px 15px;
+            font-size: 14px;
+        }
+        
+        .service-submit-btn {
+            padding: 13px;
+            font-size: 15px;
+        }
+    }
+
+
+
+
+
+
+
+/* =========================
+          FOOTER
+========================= */
+
+
+footer{
+
+    background:#111;
+
+    color:white;
+
+    padding:50px 20px;
+
+    text-align:center;
+
+}
+
+
+
+
+
+.footer-content h2{
+
+    color:#19a463;
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+}
+
+
+
+
+
+.footer-content p{
+
+    color:#ccc;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+
+
+.footer-links{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+.footer-links a{
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+
+
+
+.footer-links a:hover{
+
+    color:#19a463;
+
+}
+
+
+
+
+
+
+.copyright{
+
+    font-size:14px;
+
+    color:#aaa;
+
+}
+/* =========================
+      RESPONSIVE DESIGN
+========================= */
+
+
+
+@media(max-width:992px){
+
+
+.navbar{
+
+    width:92%;
+
+}
+
+
+.nav-links{
+
+    gap:20px;
+
+}
+
+
+
+.customer-hero{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:50px 0;
+
+}
+
+
+
+.hero-content{
+
+    width:100%;
+
+}
+
+
+
+.hero-content h1{
+
+    font-size:40px;
+
+}
+
+
+
+.hero-image{
+
+    width:70%;
+
+}
+
+
+
+.service-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+.work-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+
+.choose-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:768px){
+
+
+
+.navbar{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+
+.nav-links{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+
+
+
+.nav-buttons{
+
+    justify-content:center;
+
+}
+
+
+
+
+.hero-content h1{
+
+    font-size:32px;
+
+}
+
+
+
+
+.hero-content p{
+
+    font-size:15px;
+
+}
+
+
+
+
+.search-box{
+
+    width:100%;
+
+}
+
+
+
+
+.hero-image{
+
+    width:90%;
+
+}
+
+
+
+
+.service-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+
+
+.work-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+
+.choose-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+
+.section-title h2{
+
+    font-size:30px;
+
+}
+
+
+
+
+.about{
+
+    padding:40px 25px;
+
+}
+
+
+
+.about-content h2{
+
+    font-size:30px;
+
+}
+
+
+
+
+.contact-box{
+
+    padding:30px 20px;
+
+}
+
+
+
+
+.footer-links{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+
+}
+
+
+
+
+
+
+@media(max-width:480px){
+
+
+
+.logo{
+
+    font-size:24px;
+
+}
+
+
+
+.nav-buttons a{
+
+    padding:8px 16px;
+
+}
+
+
+
+.hero-content h1{
+
+    font-size:28px;
+
+}
+
+
+
+.search-box{
+
+    flex-direction:column;
+
+    border-radius:20px;
+
+}
+
+
+
+.search-box input{
+
+    padding:15px;
+
+}
+
+
+
+.search-box button{
+
+    padding:15px;
+
+}
+
+
+
+.service-card img{
+
+    height: 90px;px;
+
+}
+
+
+
+}
+</style>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<nav class="navbar">
+
+
+<!-- LOGO -->
+
+<div class="logo">
+
+    Zindagi <span>Asan</span>
+
+</div>
+
+
+
+
+<!-- MENU -->
+
+<ul class="nav-links">
+
+<li>
+<a href="#home">Home</a>
+</li>
+
+
+<li>
+<a href="#services">Services</a>
+</li>
+
+
+<li>
+<a href="#how-work">How Work</a>
+</li>
+
+
+<li>
+<a href="about.html">About</a>
+</li>
+
+
+<li>
+<a href="contact.html">Contact</a>
+</li>
+
+</ul>
+
+
+
+
+
+<!-- BUTTONS -->
+
+<div class="nav-buttons">
+
+<a href="customer.login.html">
+Login
+</a>
+
+
+<a href="customer-signup.html">
+Signup
+</a>
+
+</div>
+
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+
+
+
+<!-- ================= HERO SECTION ================= -->
+<div class="heroo"
+>
+
+<section class="customer-hero" id="home">
+
+
+
+<div class="hero-content">
+
+
+
+<h1>
+
+Find Trusted Services
+<br>
+At Your Doorstep
+
+</h1>
+
+
+
+
+<p>
+
+Zindagi Asan connects you with trusted
+professionals for your daily needs.
+
+</p>
+
+
+
+
+
+
+<div class="hero-btn">
+
+
+<a href="#services">
+
+Explore Services
+
+</a>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+<div class="hero-image">
+
+
+<img src="bannn-removebg-preview (1).png" alt="Customer Services">
+
+
+</div>
+
+
+
+</section>
+</div>
+<!-- ================= SERVICES SECTION ================= -->
+
+<section class="services" id="services">
+
+
+<div class="section-title">
+
+<h2>
+Our Services
+</h2>
+
+<p>
+Find trusted professionals for your daily needs.
+</p>
+
+</div>
+
+
+
+
+
+<div class="service-container">
+
+
+
+<div class="service-card">
+
+<img src="beaut.png" alt="Beauty Service">
+
+<h3>
+Beauty Services
+</h3>
+
+<p>
+Professional beauty and salon services at your doorstep.
+</p>
+
+<a href="tailor.html">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+<div class="service-card">
+
+<img src="cook.png" alt="Cook Service">
+
+<h3>
+Cook Services
+</h3>
+
+<p>
+Find skilled cooks for your daily meal needs.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="cleaner.png" alt="Cleaning Service">
+
+<h3>
+Cleaning Service
+</h3>
+
+<p>
+Reliable home cleaning services.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="elrci.png" alt="Electrician">
+
+<h3>
+Electrician
+</h3>
+
+<p>
+Quick electrical repair services.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="plumber.png" alt="Plumber">
+
+<h3>
+Plumber
+</h3>
+
+<p>
+Professional plumbing solutions.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img  src="tailor.png" alt="Tailor">
+
+<h3>
+Tailor
+</h3>
+
+<p>
+Custom stitching and alteration services.
+</p>
+
+<a href="tailor.html">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="mehnidii.png" alt="Makeup Artist">
+
+<h3>
+Makeup Artist
+</h3>
+
+<p>
+Book professional makeup artists.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="tutor.png" alt="Tutor">
+
+<h3>
+Tutor
+</h3>
+
+<p>
+Experienced tutors for learning support.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="home repair.png" alt="Home Repair">
+
+<h3>
+Home Repair
+</h3>
+
+<p>
+Solutions for home maintenance work.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="repair.png" alt="Ovean Repair">
+
+<h3>
+ovean repair
+</h3>
+
+<p>
+repair your oveans 
+</p>
+
+<a href="tailor.html">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="homethings.png" alt="Handmade Items">
+
+<h3>
+Handmade Items
+</h3>
+
+<p>
+Creative handmade products.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="delivers boy.png" alt="Delivery">
+
+<h3>
+Delivery Service
+</h3>
+
+<p>
+Fast and reliable delivery support.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="ellll.png" alt="electronic thing repair">
+
+<h3>
+electronic thing repair
+</h3>
+
+<p>
+Technical support and solutions.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="photo.png" alt="Photography">
+
+<h3>
+Photography
+</h3>
+
+<p>
+Professional photography services.
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+
+
+<div class="service-card">
+
+<img src="elder.png" alt="elder helper">
+
+<h3>
+Elder care taker
+</h3>
+
+<p>
+best elder care takers
+</p>
+
+<a href="#">
+View Service
+</a>
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+<!-- ================= HOW WORK SECTION ================= -->
+
+<section class="how-work" id="how-work">
+
+
+<div class="section-title">
+
+<h2>
+How It Works
+</h2>
+
+<p>
+Get your required service in three simple steps.
+</p>
+
+</div>
+
+
+
+
+
+<div class="work-container">
+
+
+
+<div class="work-card">
+
+
+<div class="work-number">
+01
+</div>
+
+
+<h3>
+Choose Service
+</h3>
+
+
+<p>
+Select the service you need from our trusted categories.
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="work-card">
+
+
+<div class="work-number">
+02
+</div>
+
+
+<h3>
+Connect Provider
+</h3>
+
+
+<p>
+Contact verified service providers easily and safely.
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="work-card">
+
+
+<div class="work-number">
+03
+</div>
+
+
+<h3>
+Get Service
+</h3>
+
+
+<p>
+Receive quality service at your doorstep.
+</p>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+
+<section class="choose-us">
+
+
+<div class="section-title">
+
+
+<h2>
+Why Choose Zindagi Asan?
+</h2>
+
+
+
+<p>
+We provide a simple and trusted way to get services.
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="choose-container">
+
+
+
+
+
+<div class="choose-card">
+
+
+<h3>
+Trusted Providers
+</h3>
+
+
+<p>
+Connect with skilled and verified service providers.
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="choose-card">
+
+
+<h3>
+Easy Booking
+</h3>
+
+
+<p>
+Find and contact your required service quickly.
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="choose-card">
+
+
+<h3>
+Safe & Reliable
+</h3>
+
+
+<p>
+Customer safety and satisfaction is our priority.
+</p>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+</section>
+
+<div class="form-section-wrapper">
+    <div class="service-request-container">
+        <h2 class="service-request-title">Didn't Find<br>Your<br>Service?</h2>
+        <p class="service-request-subtitle">Tell us what you need and we will help you.</p>
+        
+        <form id="serviceRequestForm">
+            <div class="service-input-group">
+                <input type="text" id="userName" class="service-input-field" placeholder="Your Name" required>
+            </div>
+            
+            <div class="service-input-group">
+                <input type="text" id="requiredService" class="service-input-field" placeholder="Required Service" required>
+            </div>
+            
+            <div class="service-input-group">
+                <input type="text" id="userLocation" class="service-input-field" placeholder="Your Location" required>
+            </div>
+            
+            <div class="service-input-group">
+                <textarea id="additionalDetails" class="service-input-field"></textarea>
+            </div>
+            
+            <button type="submit" class="service-submit-btn">Submit Request</button>
+        </form>
+    </div>
+</div>
+<!-- ================= FOOTER ================= -->
+
+
+<footer>
+
+
+<div class="footer-content">
+
+
+
+<h2>
+Zindagi Asan
+</h2>
+
+
+
+
+<p>
+Making daily services easier for everyone.
+</p>
+
+
+
+
+
+
+<div class="footer-links">
+
+
+<a href="#home">
+Home
+</a>
+
+
+
+<a href="#services">
+Services
+</a>
+
+
+
+<a href="#how-work">
+How Work
+</a>
+
+
+
+<a href="about.html">
+About
+</a>
+
+
+
+<a href="contact.html">
+Contact
+</a>
+
+
+
+</div>
+
+
+
+
+
+
+<p class="copyright">
+
+© 2026 Zindagi Asan. All Rights Reserved.
+
+</p>
+
+
+
+
+
+</div>
+
+
+</footer>
+<script>
+    // =====================================
+// ZINDAGI ASAN - CUSTOMER PAGE JS
+// =====================================
+
+
+
+// ================================
+// SERVICE SEARCH / FILTER
+// ================================
+
+
+const searchInput = document.querySelector(".search-box input");
+const searchButton = document.querySelector(".search-box button");
+
+const serviceCards = document.querySelectorAll(".service-card");
+
+
+
+function searchServices(){
+
+
+    let searchValue = searchInput.value
+    .toLowerCase()
+    .trim();
+
+
+
+    serviceCards.forEach(card => {
+
+
+        let serviceTitle = card.querySelector("h3")
+        .innerText
+        .toLowerCase();
+
+
+
+        if(serviceTitle.includes(searchValue)){
+
+
+            card.style.display = "block";
+
+
+        }
+
+        else{
+
+
+            card.style.display = "none";
+
+
+        }
+
+
+
+    });
+
+
+
+}
+
+
+
+
+
+// Search Button Click
+
+searchButton.addEventListener("click", function(){
+
+    searchServices();
+
+});
+
+
+
+
+
+
+// Search While Typing
+
+searchInput.addEventListener("keyup", function(){
+
+
+    searchServices();
+
+
+});
+
+
+
+
+
+
+
+
+
+// ================================
+// VIEW SERVICE BUTTON
+// ================================
+
+
+const viewButtons = document.querySelectorAll(".service-card a");
+
+
+
+viewButtons.forEach(button => {
+
+
+
+    button.addEventListener("click", function(e){
+
+
+
+        e.preventDefault();
+
+
+
+        let serviceName = 
+        this.parentElement
+        .querySelector("h3")
+        .innerText;
+
+
+
+
+        alert(
+            serviceName + 
+            " selected. Please login to continue."
+        );
+
+
+
+    });
+
+
+
+});
+
+
+
+
+
+
+
+
+
+// ================================
+// SMOOTH SCROLL
+// ================================
+
+
+
+const navLinks = document.querySelectorAll(
+"a[href^='#']"
+);
+
+
+
+navLinks.forEach(link => {
+
+
+
+    link.addEventListener("click", function(e){
+
+
+
+        let section = document.querySelector(
+            this.getAttribute("href")
+        );
+
+
+
+        if(section){
+
+
+            e.preventDefault();
+
+
+
+            section.scrollIntoView({
+
+                behavior:"smooth"
+
+            });
+
+
+
+        }
+
+
+
+    });
+
+
+
+});
+
+
+
+
+
+
+
+
+// ================================
+// PAGE LOAD MESSAGE
+// ================================
+
+
+window.addEventListener("load",()=>{
+
+
+    console.log(
+        "Zindagi Asan Customer Page Loaded"
+    );
+
+
+});
+</script>
+</body>
+</html>
